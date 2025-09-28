@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>钓驻橘乡绿 - 橘色赋能的垂钓度假共富新路径</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind 配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E67E22', // 橘色主色调
+                        secondary: '#27AE60', // 绿色辅助色
+                        tertiary: '#3498DB', // 蓝色点缀色（代表水域）
+                        dark: '#34495E',
+                        light: '#F8F9FA'
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .text-shadow-lg {
+                text-shadow: 0 4px 8px rgba(0,0,0,0.25);
+            }
+            .transition-transform {
+                transition-property: transform;
+                transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+                transition-duration: 300ms;
+            }
+            .scale-hover {
+                @apply hover:scale-105 transition-all duration-300;
+            }
+            .card-shadow {
+                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+            }
+            .section-padding {
+                @apply py-16 md:py-24;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
+                    <i class="fa fa-leaf text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold text-white text-shadow-lg">钓驻橘乡绿</span>
+            </a>
+            
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-white hover:text-primary/90 transition-colors font-medium">首页</a>
+                <a href="#about" class="text-white hover:text-primary/90 transition-colors font-medium">项目介绍</a>
+                <a href="#experience" class="text-white hover:text-primary/90 transition-colors font-medium">体验预约</a>
+                <a href="#talent" class="text-white hover:text-primary/90 transition-colors font-medium">人才计划</a>
+                <a href="#stories" class="text-white hover:text-primary/90 transition-colors font-medium">共富故事</a>
+                <a href="#shop" class="text-white hover:text-primary/90 transition-colors font-medium">文创商城</a>
+                <a href="#news" class="text-white hover:text-primary/90 transition-colors font-medium">新闻动态</a>
+                <a href="#contact" class="text-white hover:text-primary/90 transition-colors font-medium">联系我们</a>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-white text-2xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden bg-white shadow-lg absolute w-full left-0 top-full transform -translate-y-full opacity-0 transition-all duration-300 pointer-events-none">
+            <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                <a href="#home" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">首页</a>
+                <a href="#about" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">项目介绍</a>
+                <a href="#experience" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">体验预约</a>
+                <a href="#talent" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">人才计划</a>
+                <a href="#stories" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">共富故事</a>
+                <a href="#shop" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">文创商城</a>
+                <a href="#news" class="text-dark hover:text-primary transition-colors py-2 border-b border-gray-100">新闻动态</a>
+                <a href="#contact" class="text-dark hover:text-primary transition-colors py-2">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 首页/Banner区域 -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://picsum.photos/id/130/1920/1080" alt="橘园与鱼塘交织的生态景观" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-dark/50"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 z-10 text-center">
+            <h1 class="text-[clamp(2.5rem,6vw,4.5rem)] font-bold text-white mb-6 leading-tight text-shadow-lg">
+                钓驻橘乡绿
+            </h1>
+            <p class="text-[clamp(1.2rem,3vw,1.8rem)] text-white/90 mb-10 max-w-3xl mx-auto text-shadow">
+                橘色赋能的垂钓度假共富新路径
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <span class="px-4 py-2 bg-primary/20 text-white rounded-full backdrop-blur-sm">生态垂钓</span>
+                <span class="px-4 py-2 bg-secondary/20 text-white rounded-full backdrop-blur-sm">橘产体验</span>
+                <span class="px-4 py-2 bg-tertiary/20 text-white rounded-full backdrop-blur-sm">文创赋能</span>
+                <span class="px-4 py-2 bg-dark/20 text-white rounded-full backdrop-blur-sm">休闲度假</span>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#experience" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full scale-hover">
+                    立即预约
+                </a>
+                <a href="#about" class="px-8 py-3 bg-white/20 hover:bg-white/30 text-white font-semibold rounded-full backdrop-blur-sm scale-hover">
+                    了解更多
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <a href="#highlights" class="flex flex-col items-center">
+                <span class="mb-2">向下滚动</span>
+                <i class="fa fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 核心亮点区 -->
+    <section id="highlights" class="section-padding bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">项目核心亮点</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">我们的项目融合生态、体验、人才与共富四大核心要素，打造乡村振兴新典范</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 亮点1 -->
+                <div class="bg-light rounded-xl p-8 card-shadow scale-hover">
+                    <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+                        <i class="fa fa-tree text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">生态融合</h3>
+                    <p class="text-gray-600">"橘园-鱼塘"生态循环系统，实现绿色低碳可持续发展，打造人与自然和谐共生的典范</p>
+                </div>
+                
+                <!-- 亮点2 -->
+                <div class="bg-light rounded-xl p-8 card-shadow scale-hover">
+                    <div class="w-16 h-16 rounded-full bg-secondary/10 flex items-center justify-center mb-6">
+                        <i class="fa fa-users text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">多元体验</h3>
+                    <p class="text-gray-600">四大功能区满足全年龄段需求，提供从休闲垂钓到橘产加工的丰富体验项目</p>
+                </div>
+                
+                <!-- 亮点3 -->
+                <div class="bg-light rounded-xl p-8 card-shadow scale-hover">
+                    <div class="w-16 h-16 rounded-full bg-tertiary/10 flex items-center justify-center mb-6">
+                        <i class="fa fa-graduation-cap text-tertiary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">人才集聚</h3>
+                    <p class="text-gray-600">"引育留用"人才生态体系，助力青年返乡创业就业，为乡村发展注入新活力</p>
+                </div>
+                
+                <!-- 亮点4 -->
+                <div class="bg-light rounded-xl p-8 card-shadow scale-hover">
+                    <div class="w-16 h-16 rounded-full bg-dark/10 flex items-center justify-center mb-6">
+                        <i class="fa fa-line-chart text-dark text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">共富典范</h3>
+                    <p class="text-gray-600">"企业+合作社+农户"的创新模式，带动村民增收致富，实现区域共同发展</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实时动态区 -->
+    <section id="news" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">实时动态</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">了解项目最新进展、活动预告与重要事件</p>
+            </div>
+            
+            <div class="relative">
+                <!-- 时间轴线 -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary/20"></div>
+                
+                <!-- 动态列表 -->
+                <div class="space-y-16">
+                    <!-- 动态1 -->
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 mt-8 md:mt-0">
+                            <span class="text-sm text-primary font-medium">2023年10月15日</span>
+                            <h3 class="text-xl font-semibold mt-2 mb-3">秋季橘香垂钓大赛圆满落幕</h3>
+                            <p class="text-gray-600 mb-4">为期两天的秋季垂钓大赛吸引了来自全国各地的120名垂钓爱好者参与，最终来自本地的张先生以总重18.6公斤获得冠军。</p>
+                            <a href="#" class="text-primary hover:text-primary/80 font-medium inline-flex items-center">
+                                查看详情 <i class="fa fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="md:w-12 flex justify-center order-1 md:order-2">
+                            <div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center z-10">
+                                <i class="fa fa-trophy"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="md:w-1/2 md:pl-12 order-3">
+                            <img src="https://picsum.photos/id/237/600/400" alt="秋季橘香垂钓大赛现场" class="rounded-lg w-full h-48 object-cover">
+                        </div>
+                    </div>
+                    
+                    <!-- 动态2 -->
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 md:pr-12 order-2">
+                            <img src="https://picsum.photos/id/1080/600/400" alt="橘园民宿正式开业" class="rounded-lg w-full h-48 object-cover">
+                        </div>
+                        
+                        <div class="md:w-12 flex justify-center order-1">
+                            <div class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center z-10">
+                                <i class="fa fa-home"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="md:w-1/2 md:pl-12 order-3 mt-8 md:mt-0">
+                            <span class="text-sm text-primary font-medium">2023年9月28日</span>
+                            <h3 class="text-xl font-semibold mt-2 mb-3">橘园民宿正式开业迎客</h3>
+                            <p class="text-gray-600 mb-4">经过6个月的精心打造，我们的橘园民宿终于揭开神秘面纱，首批12间特色客房全部预订一空，国庆期间预订量已达80%。</p>
+                            <a href="#" class="text-primary hover:text-primary/80 font-medium inline-flex items-center">
+                                查看详情 <i class="fa fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- 动态3 -->
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 mt-8 md:mt-0">
+                            <span class="text-sm text-primary font-medium">2023年8月5日</span>
+                            <h3 class="text-xl font-semibold mt-2 mb-3">橘香文创产品系列发布</h3>
+                            <p class="text-gray-600 mb-4">我们推出了首批15款橘香文创产品，包括橘香护手霜、陈皮普洱茶、橘瓣造型收纳盒等，上线首周销售额突破10万元。</p>
+                            <a href="#" class="text-primary hover:text-primary/80 font-medium inline-flex items-center">
+                                查看详情 <i class="fa fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="md:w-12 flex justify-center order-1 md:order-2">
+                            <div class="w-10 h-10 rounded-full bg-tertiary text-white flex items-center justify-center z-10">
+                                <i class="fa fa-gift"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="md:w-1/2 md:pl-12 order-3">
+                            <img src="https://picsum.photos/id/292/600/400" alt="橘香文创产品展示" class="rounded-lg w-full h-48 object-cover">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block px-8 py-3 border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold rounded-full transition-colors duration-300">
+                        查看更多动态
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目介绍 -->
+    <section id="about" class="section-padding bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">项目介绍</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">以橘为核心、水为纽带、文为灵魂，打造乡村振兴新标杆</p>
+            </div>
+            
+            <!-- 项目背景 -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-semibold mb-6 flex items-center">
+                    <span class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-history text-primary"></i>
+                    </span>
+                    项目背景
+                </h3>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <p class="text-gray-600 mb-4">在乡村振兴战略背景下，我们发现许多地区面临乡村人才短缺、"橘+水"资源闲置等问题。以陕西汉中为例，当地拥有丰富的柑橘种植资源和水资源，但未能形成有效的产业融合。</p>
+                        <p class="text-gray-600 mb-4">借鉴袁家村、武夷山等成功案例，我们提出"钓驻橘乡绿"项目，旨在通过"橘为核心、水为纽带、文为灵魂"的定位，实现生态、产业、文化的三维融合。</p>
+                        <p class="text-gray-600">项目响应国家关于乡村振兴、生态振兴、人才振兴的相关政策，致力于打造一个可持续发展的乡村振兴新模式。</p>
+                    </div>
+                    <div class="relative">
+                        <img src="https://picsum.photos/id/1043/800/600" alt="橘园风光" class="rounded-xl w-full h-auto shadow-lg">
+                        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg max-w-xs">
+                            <p class="text-sm text-gray-600 italic">"绿水青山就是金山银山，我们要让橘乡的每一片绿叶、每一颗果实都成为致富的源泉。"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 项目意义 -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-semibold mb-6 flex items-center">
+                    <span class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-lightbulb-o text-primary"></i>
+                    </span>
+                    项目意义
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 产业链重构 -->
+                    <div class="bg-light p-6 rounded-xl card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fa fa-link text-primary"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">产业链重构</h4>
+                        <p class="text-gray-600 mb-4">通过"初级产品→加工衍生→文化体验"全链条价值体系，实现橘子溢价3-5倍，游客承载量提升4倍。</p>
+                        <div class="mt-6">
+                            <canvas id="valueChainChart" width="400" height="200"></canvas>
+                        </div>
+                    </div>
+                    
+                    <!-- 人才生态 -->
+                    <div class="bg-light p-6 rounded-xl card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center mb-4">
+                            <i class="fa fa-users text-secondary"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">人才生态</h4>
+                        <p class="text-gray-600 mb-4">构建"岗位设置→技能培训→创业孵化→收益分红"的人才培育路径，吸引各类人才返乡发展。</p>
+                        <ul class="mt-4 space-y-2">
+                            <li class="flex items-center text-gray-600">
+                                <i class="fa fa-check-circle text-secondary mr-2"></i>
+                                技术型人才（种植、养殖专家）
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <i class="fa fa-check-circle text-secondary mr-2"></i>
+                                运营型人才（赛事、民宿管理）
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <i class="fa fa-check-circle text-secondary mr-2"></i>
+                                创意型人才（文创设计、新媒体）
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <i class="fa fa-check-circle text-secondary mr-2"></i>
+                                服务型人才（接待、教学服务）
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 协同振兴 -->
+                    <div class="bg-light p-6 rounded-xl card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-tertiary/10 flex items-center justify-center mb-4">
+                            <i class="fa fa-handshake-o text-tertiary"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">协同振兴</h4>
+                        <p class="text-gray-600 mb-4">借鉴金湖三园农庄案例，建立"企业+合作社+农户"利益联结机制，实现生态、经济、文化协同发展。</p>
+                        <div class="mt-6">
+                            <canvas id="cooperationChart" width="400" height="200"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 四大功能区 -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-6 flex items-center">
+                    <span class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-map-o text-primary"></i>
+                    </span>
+                    四大功能区
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- 生态垂钓区 -->
+                    <div class="group relative overflow-hidden rounded-xl h-80">
+                        <img src="https://picsum.photos/id/1060/800/600" alt="生态垂钓区" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/40 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full">
+                            <h4 class="text-2xl font-bold text-white mb-3">生态垂钓区</h4>
+                            <p class="text-white/90 mb-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                                提供分层垂钓服务（亲子/竞技/休闲），体验渔产衍生活动，感受生态养殖模式的魅力。
+                            </p>
+                            <a href="#" class="inline-block text-white border-b border-white/50 hover:border-white pb-1 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 delay-100">
+                                了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- 橘产体验区 -->
+                    <div class="group relative overflow-hidden rounded-xl h-80">
+                        <img src="https://picsum.photos/id/1080/800/600" alt="橘产体验区" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/40 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full">
+                            <h4 class="text-2xl font-bold text-white mb-3">橘产体验区</h4>
+                            <p class="text-white/90 mb-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                                体验橘子采摘、果酱制作、果酒酿造、陈皮加工全流程，非橘子季也有丰富延伸产品。
+                            </p>
+                            <a href="#" class="inline-block text-white border-b border-white/50 hover:border-white pb-1 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 delay-100">
+                                了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- 文创融合区 -->
+                    <div class="group relative overflow-hidden rounded-xl h-80">
+                        <img src="https://picsum.photos/id/292/800/600" alt="文创融合区" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/40 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full">
+                            <h4 class="text-2xl font-bold text-white mb-3">文创融合区</h4>
+                            <p class="text-white/90 mb-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                                探索分层联名合作模式，参与文创衍生体验活动，感受全链路品控保障的优质产品。
+                            </p>
+                            <a href="#" class="inline-block text-white border-b border-white/50 hover:border-white pb-1 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 delay-100">
+                                了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- 休闲度假区 -->
+                    <div class="group relative overflow-hidden rounded-xl h-80">
+                        <img src="https://picsum.photos/id/164/800/600" alt="休闲度假区" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/40 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full">
+                            <h4 class="text-2xl font-bold text-white mb-3">休闲度假区</h4>
+                            <p class="text-white/90 mb-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                                品尝"渔橘宴"特色餐饮，入住渔景木屋与橘园民宿，享受宁静舒适的乡村假期。
+                            </p>
+                            <a href="#" class="inline-block text-white border-b border-white/50 hover:border-white pb-1 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 delay-100">
+                                了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 体验预约 -->
+    <section id="experience" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">体验预约</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">预约您的专属橘乡体验，开启一段难忘的乡村之旅</p>
+            </div>
+            
+            <!-- 预约选项卡 -->
+            <div class="mb-8">
+                <div class="flex flex-wrap border-b border-gray-200">
+                    <button class="tab-button active py-4 px-6 font-medium text-primary border-b-2 border-primary" data-tab="fishing">
+                        <i class="fa fa-fish mr-2"></i>垂钓预约
+                    </button>
+                    <button class="tab-button py-4 px-6 font-medium text-gray-500 hover:text-primary" data-tab="orange">
+                        <i class="fa fa-apple mr-2"></i>橘产体验
+                    </button>
+                    <button class="tab-button py-4 px-6 font-medium text-gray-500 hover:text-primary" data-tab="accommodation">
+                        <i class="fa fa-bed mr-2"></i>住宿预订
+                    </button>
+                    <button class="tab-button py-4 px-6 font-medium text-gray-500 hover:text-primary" data-tab="group">
+                        <i class="fa fa-users mr-2"></i>团体定制
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 预约表单 -->
+            <div class="bg-white rounded-xl shadow-lg p-8 max-w-4xl mx-auto">
+                <!-- 垂钓预约 -->
+                <div class="tab-content active" id="fishing-tab">
+                    <h3 class="text-xl font-semibold mb-6">垂钓体验预约</h3>
+                    <form>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="fishing-name">姓名</label>
+                                <input type="text" id="fishing-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的姓名">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="fishing-phone">联系电话</label>
+                                <input type="tel" id="fishing-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的联系电话">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">预约类型</label>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="radio" name="fishing-type" class="mr-3 text-primary">
+                                    <span>亲子垂钓</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="radio" name="fishing-type" class="mr-3 text-primary">
+                                    <span>竞技垂钓</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="radio" name="fishing-type" class="mr-3 text-primary">
+                                    <span>休闲垂钓</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="fishing-date">预约日期</label>
+                                <input type="date" id="fishing-date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="fishing-time">预约时段</label>
+                                <select id="fishing-time" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                    <option value="">请选择时段</option>
+                                    <option value="morning">上午 9:00-12:00</option>
+                                    <option value="afternoon">下午 14:00-17:00</option>
+                                    <option value="full-day">全天 9:00-17:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="fishing-people">参与人数</label>
+                            <input type="number" id="fishing-people" min="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入参与人数">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="fishing-notes">特殊需求</label>
+                            <textarea id="fishing-notes" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="如儿童渔具租赁等特殊需求"></textarea>
+                        </div>
+                        
+                        <div class="text-right">
+                            <button type="submit" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full scale-hover">
+                                提交预约
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- 橘产体验预约 -->
+                <div class="tab-content hidden" id="orange-tab">
+                    <h3 class="text-xl font-semibold mb-6">橘产体验预约</h3>
+                    <form>
+                        <!-- 橘产体验表单内容 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="orange-name">姓名</label>
+                                <input type="text" id="orange-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的姓名">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="orange-phone">联系电话</label>
+                                <input type="tel" id="orange-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的联系电话">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">体验项目</label>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="orange-project" class="mr-3 text-primary">
+                                    <span>橘子采摘</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="orange-project" class="mr-3 text-primary">
+                                    <span>果酱制作</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="orange-project" class="mr-3 text-primary">
+                                    <span>果酒酿造</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="orange-project" class="mr-3 text-primary">
+                                    <span>陈皮加工</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="orange-date">预约日期</label>
+                                <input type="date" id="orange-date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="orange-session">预约场次</label>
+                                <select id="orange-session" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                    <option value="">请选择场次</option>
+                                    <option value="morning">上午 9:00-11:00</option>
+                                    <option value="afternoon">下午 14:00-16:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="orange-people">预约人数</label>
+                            <select id="orange-people" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                <option value="">请选择人数</option>
+                                <option value="1">单人</option>
+                                <option value="2">亲子（1大1小）</option>
+                                <option value="3">亲子（2大1小）</option>
+                                <option value="group">团体（10人以上）</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="orange-service">附加服务</label>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="orange-service" class="mr-3 text-primary">
+                                    <span>成品包装（含LOGO定制）</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="orange-service" class="mr-3 text-primary">
+                                    <span>拍照留念</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="text-right">
+                            <button type="submit" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full scale-hover">
+                                提交预约
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- 住宿预订 -->
+                <div class="tab-content hidden" id="accommodation-tab">
+                    <h3 class="text-xl font-semibold mb-6">住宿预订</h3>
+                    <form>
+                        <!-- 住宿预订表单内容 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="room-name">姓名</label>
+                                <input type="text" id="room-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的姓名">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="room-phone">联系电话</label>
+                                <input type="tel" id="room-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的联系电话">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">房型选择</label>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <label class="border-2 border-gray-200 rounded-lg overflow-hidden cursor-pointer hover:border-primary transition-colors">
+                                    <input type="radio" name="room-type" class="sr-only peer">
+                                    <div class="p-4 bg-white peer-checked:bg-primary/5">
+                                        <img src="https://picsum.photos/id/164/600/400" alt="渔景木屋" class="w-full h-40 object-cover rounded-lg mb-3">
+                                        <h4 class="font-semibold">渔景木屋</h4>
+                                        <p class="text-sm text-gray-600 mb-2">独立卫浴、观景阳台、手工台</p>
+                                        <p class="text-primary font-medium">¥580/晚</p>
+                                    </div>
+                                </label>
+                                
+                                <label class="border-2 border-gray-200 rounded-lg overflow-hidden cursor-pointer hover:border-primary transition-colors">
+                                    <input type="radio" name="room-type" class="sr-only peer">
+                                    <div class="p-4 bg-white peer-checked:bg-primary/5">
+                                        <img src="https://picsum.photos/id/1060/600/400" alt="橘园民宿" class="w-full h-40 object-cover rounded-lg mb-3">
+                                        <h4 class="font-semibold">橘园民宿</h4>
+                                        <p class="text-sm text-gray-600 mb-2">橘园景观、橘香装饰、家庭房</p>
+                                        <p class="text-primary font-medium">¥680/晚</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="check-in">入住日期</label>
+                                <input type="date" id="check-in" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="check-out">退房日期</label>
+                                <input type="date" id="check-out" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="adults">成人数量</label>
+                                <input type="number" id="adults" min="1" value="2" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="children">儿童数量</label>
+                                <input type="number" id="children" min="0" value="0" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="room-notes">特殊需求</label>
+                            <textarea id="room-notes" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="如早餐需求、过敏提示等"></textarea>
+                        </div>
+                        
+                        <div class="text-right">
+                            <button type="submit" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full scale-hover">
+                                预订房间
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- 团体定制 -->
+                <div class="tab-content hidden" id="group-tab">
+                    <h3 class="text-xl font-semibold mb-6">团体定制预约</h3>
+                    <form>
+                        <!-- 团体定制表单内容 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="group-name">联系人姓名</label>
+                                <input type="text" id="group-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入联系人姓名">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="group-phone">联系电话</label>
+                                <input type="tel" id="group-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入联系电话">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="group-type">团体类型</label>
+                                <select id="group-type" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                    <option value="">请选择团体类型</option>
+                                    <option value="enterprise">企业团建</option>
+                                    <option value="family">家庭聚会</option>
+                                    <option value="study">研学团队</option>
+                                    <option value="other">其他类型</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="group-size">团体人数</label>
+                                <input type="number" id="group-size" min="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入团体人数">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="group-date">预计日期</label>
+                                <input type="date" id="group-date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2" for="group-days">预计天数</label>
+                                <input type="number" id="group-days" min="1" value="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">意向项目</label>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="group-project" class="mr-3 text-primary">
+                                    <span>垂钓体验</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="group-project" class="mr-3 text-primary">
+                                    <span>橘产加工</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="group-project" class="mr-3 text-primary">
+                                    <span>文创制作</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="group-project" class="mr-3 text-primary">
+                                    <span>特色餐饮</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="group-project" class="mr-3 text-primary">
+                                    <span>民宿住宿</span>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-primary transition-colors">
+                                    <input type="checkbox" name="group-project" class="mr-3 text-primary">
+                                    <span>团建活动</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2" for="group需求">详细需求描述</label>
+                            <textarea id="group需求" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请详细描述您的需求，如行程安排、餐饮要求、预算范围等"></textarea>
+                        </div>
+                        
+                        <div class="text-right">
+                            <button type="submit" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full scale-hover">
+                                提交定制需求
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 人才计划 -->
+    <section id="talent" class="section-padding bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">人才计划</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">搭建人才发展平台，助力乡村振兴与共同富裕</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- 左侧：岗位招聘和技能培训 -->
+                <div class="space-y-12">
+                    <!-- 岗位招聘 -->
+                    <div class="bg-light rounded-xl p-8 card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+                            <i class="fa fa-briefcase text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-6">岗位招聘</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- 技术型岗位 -->
+                            <div>
+                                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                                    <span class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mr-2 text-primary">
+                                        <i class="fa fa-wrench"></i>
+                                    </span>
+                                    技术型岗位
+                                </h4>
+                                <ul class="space-y-3 pl-8">
+                                    <li class="flex justify-between">
+                                        <span>橘树培育专员</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>水产养殖技术员</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>食品加工师</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <!-- 运营型岗位 -->
+                            <div>
+                                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                                    <span class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mr-2 text-primary">
+                                        <i class="fa fa-line-chart"></i>
+                                    </span>
+                                    运营型岗位
+                                </h4>
+                                <ul class="space-y-3 pl-8">
+                                    <li class="flex justify-between">
+                                        <span>垂钓赛事策划</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>民宿店长</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>餐饮品控主管</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <!-- 创意型岗位 -->
+                            <div>
+                                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                                    <span class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mr-2 text-primary">
+                                        <i class="fa fa-paint-brush"></i>
+                                    </span>
+                                    创意型岗位
+                                </h4>
+                                <ul class="space-y-3 pl-8">
+                                    <li class="flex justify-between">
+                                        <span>文创设计师</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>IP开发专员</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>新媒体运营</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <!-- 服务型岗位 -->
+                            <div>
+                                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                                    <span class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mr-2 text-primary">
+                                        <i class="fa fa-smile-o"></i>
+                                    </span>
+                                    服务型岗位
+                                </h4>
+                                <ul class="space-y-3 pl-8">
+                                    <li class="flex justify-between">
+                                        <span>接待引导员</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>体验教学师</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                    <li class="flex justify-between">
+                                        <span>保洁后勤</span>
+                                        <a href="#" class="text-primary hover:text-primary/80 text-sm">申请 <i class="fa fa-arrow-right ml-1"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 技能培训 -->
+                    <div class="bg-light rounded-xl p-8 card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center mb-6">
+                            <i class="fa fa-graduation-cap text-secondary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-6">技能培训</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- 培训项目 -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <div class="border border-gray-200 rounded-lg p-4 hover:border-secondary transition-colors">
+                                    <h4 class="font-semibold mb-2">农业技术培训</h4>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• 橘树种植</li>
+                                        <li>• 病虫害防治</li>
+                                        <li>• 生态养殖</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="border border-gray-200 rounded-lg p-4 hover:border-secondary transition-colors">
+                                    <h4 class="font-semibold mb-2">文旅运营培训</h4>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• 民宿管理</li>
+                                        <li>• 赛事组织</li>
+                                        <li>• 客户服务</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="border border-gray-200 rounded-lg p-4 hover:border-secondary transition-colors">
+                                    <h4 class="font-semibold mb-2">文创技能培训</h4>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• 产品设计</li>
+                                        <li>• 短视频拍摄</li>
+                                        <li>• 直播带货</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- 近期培训课程表 -->
+                            <div>
+                                <h4 class="font-semibold text-lg mb-3">近期培训课程表</h4>
+                                <div class="overflow-x-auto">
+                                    <table class="min-w-full">
+                                        <thead>
+                                            <tr class="bg-gray-50">
+                                                <th class="py-2 px-4 text-left text-sm font-medium text-gray-600">培训项目</th>
+                                                <th class="py-2 px-4 text-left text-sm font-medium text-gray-600">时间</th>
+                                                <th class="py-2 px-4 text-left text-sm font-medium text-gray-600">地点</th>
+                                                <th class="py-2 px-4 text-left text-sm font-medium text-gray-600">操作</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-gray-200">
+                                            <tr>
+                                                <td class="py-2 px-4 text-sm">橘树病虫害防治</td>
+                                                <td class="py-2 px-4 text-sm">10月25日 9:00-11:30</td>
+                                                <td class="py-2 px-4 text-sm">培训中心A厅</td>
+                                                <td class="py-2 px-4 text-sm">
+                                                    <a href="#" class="text-secondary hover:text-secondary/80">报名</a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2 px-4 text-sm">民宿服务礼仪</td>
+                                                <td class="py-2 px-4 text-sm">10月28日 14:00-16:30</td>
+                                                <td class="py-2 px-4 text-sm">培训中心B厅</td>
+                                                <td class="py-2 px-4 text-sm">
+                                                    <a href="#" class="text-secondary hover:text-secondary/80">报名</a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2 px-4 text-sm">乡村短视频创作</td>
+                                                <td class="py-2 px-4 text-sm">11月2日 9:00-16:00</td>
+                                                <td class="py-2 px-4 text-sm">培训中心C厅</td>
+                                                <td class="py-2 px-4 text-sm">
+                                                    <a href="#" class="text-secondary hover:text-secondary/80">报名</a>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧：创业孵化和新农人故事 -->
+                <div class="space-y-12">
+                    <!-- 创业孵化 -->
+                    <div class="bg-light rounded-xl p-8 card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-tertiary/10 flex items-center justify-center mb-6">
+                            <i class="fa fa-lightbulb-o text-tertiary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-6">创业孵化</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- 孵化支持 -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 rounded-full bg-tertiary/10 flex items-center justify-center mx-auto mb-4">
+                                        <i class="fa fa-building text-tertiary text-2xl"></i>
+                                    </div>
+                                    <h4 class="font-semibold mb-2">空间支持</h4>
+                                    <p class="text-sm text-gray-600">橘文创创客空间（免费工位、设备使用）</p>
+                                </div>
+                                
+                                <div class="text-center">
+                                    <div class="w-16 h-16 rounded-full bg-tertiary/10 flex items-center justify-center mx-auto mb-4">
+                                        <i class="fa fa-handshake-o text-tertiary text-2xl"></i>
+                                    </div>
+                                    <h4 class="font-semibold mb-2">资源支持</h4>
+                                    <p class="text-sm text-gray-600">原料供应对接、销售渠道共享</p>
+                                </div>
+                                
+                                <div class="text-center">
+                                    <div class="w-16 h-16 rounded-full bg-tertiary/10 flex items-center justify-center mx-auto mb-4">
+                                        <i class="fa fa-money text-tertiary text-2xl"></i>
+                                    </div>
+                                    <h4 class="font-semibold mb-2">资金支持</h4>
+                                    <p class="text-sm text-gray-600">提供创业补贴、低息贷款对接</p>
+                                </div>
+                            </div>
+                            
+                            <!-- 成功案例 -->
+                            <div>
+                                <h4 class="font-semibold text-lg mb-3">成功案例</h4>
+                                
+                                <div class="space-y-4">
+                                    <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow">
+                                        <div class="flex flex-col md:flex-row">
+                                            <div class="md:w-1/3">
+                                                <img src="https://picsum.photos/id/292/400/300" alt="橘香文创工作室" class="w-full h-full object-cover">
+                                            </div>
+                                            <div class="md:w-2/3 p-4">
+                                                <h5 class="font-semibold mb-1">橘香文创工作室</h5>
+                                                <p class="text-sm text-gray-600 mb-2">由返乡大学生创立，专注橘元素文创产品设计与销售，月销售额突破5万元。</p>
+                                                <a href="#" class="text-sm text-tertiary hover:text-tertiary/80">查看详情</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow">
+                                        <div class="flex flex-col md:flex-row">
+                                            <div class="md:w-1/3">
+                                                <img src="https://picsum.photos/id/1083/400/300" alt="乡村直播团队" class="w-full h-full object-cover">
+                                            </div>
+                                            <div class="md:w-2/3 p-4">
+                                                <h5 class="font-semibold mb-1">乡村直播团队</h5>
+                                                <p class="text-sm text-gray-600 mb-2">由本地农户组成的直播团队，通过电商平台销售橘乡特产，年销售额超200万元。</p>
+                                                <a href="#" class="text-sm text-tertiary hover:text-tertiary/80">查看详情</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 新农人故事 -->
+                    <div class="bg-light rounded-xl p-8 card-shadow">
+                        <div class="w-12 h-12 rounded-full bg-dark/10 flex items-center justify-center mb-6">
+                            <i class="fa fa-user text-dark text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-6">新农人故事</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- 故事1 -->
+                            <div class="relative pl-10 pb-6 border-b border-gray-200">
+                                <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <h4 class="font-semibold mb-2">李小明：从城市白领到橘园主理人</h4>
+                                <p class="text-gray-600 text-sm mb-3">32岁的李小明放弃了城市的高薪工作，回到家乡参与"钓驻橘乡绿"项目，如今管理着20亩橘园，年收入超过20万元。</p>
+                                <a href="#" class="text-sm text-primary hover:text-primary/80">阅读全文</a>
+                            </div>
+                            
+                            <!-- 故事2 -->
+                            <div class="relative pl-10 pb-6 border-b border-gray-200">
+                                <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <h4 class="font-semibold mb-2">张美玲：返乡创业的"橘香女王"</h4>
+                                <p class="text-gray-600 text-sm mb-3">张美玲利用自己的食品加工专业知识，开发了10余种橘子深加工产品，不仅自己致富，还带动了周边15户农户增收。</p>
+                                <a href="#" class="text-sm text-primary hover:text-primary/80">阅读全文</a>
+                            </div>
+                            
+                            <!-- 故事3 -->
+                            <div class="relative pl-10">
+                                <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <h4 class="font-semibold mb-2">王建国：老渔民的"新钓法"</h4>
+                                <p class="text-gray-600 text-sm mb-3">65岁的王建国从事渔业40年，项目实施后，他学习了生态养殖和休闲垂钓服务技能，收入比以前翻了一番。</p>
+                                <a href="#" class="text-sm text-primary hover:text-primary/80">阅读全文</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 共富故事 -->
+    <section id="stories" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">共富故事</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">见证橘乡的蜕变，分享共同富裕的喜悦</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                <!-- 村民增收案例 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg scale-hover">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://picsum.photos/id/1080/600/400" alt="村民增收案例" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-4">村民增收案例</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-medium text-primary">陈大叔的橘园新生</h4>
+                                <p class="text-gray-600 text-sm">参与项目前，陈大叔的5亩橘园年收入不足2万元。加入合作社后，通过统一管理、品牌销售和旅游采摘，年收入达到8万元。</p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-primary">刘大姐的民宿事业</h4>
+                                <p class="text-gray-600 text-sm">将自家农房改造成橘园民宿，旺季每月收入超过1.5万元，不仅自家致富，还带动周边农户提供食材，共同增收。</p>
+                            </div>
+                        </div>
+                        <a href="#" class="inline-block mt-6 text-primary hover:text-primary/80 font-medium">
+                            查看更多案例 <i class="fa fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 合作农户故事 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg scale-hover">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://picsum.photos/id/1083/600/400" alt="合作农户故事" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-4">合作农户故事</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-medium text-primary">"土地入股让我多了份保障"</h4>
+                                <p class="text-gray-600 text-sm">李大爷将自家3亩土地入股合作社，不仅每年有固定分红，还能在园区工作获得工资收入，晚年生活无忧。</p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-primary">从单打独斗到抱团发展</h4>
+                                <p class="text-gray-600 text-sm">"以前自己种橘子，销路不稳定，价格也上不去。加入合作社后，统一销售、统一品牌，收入稳定多了。"</p>
+                            </div>
+                        </div>
+                        <a href="#" class="inline-block mt-6 text-primary hover:text-primary/80 font-medium">
+                            聆听更多故事 <i class="fa fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 区域发展数据 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg p-6 scale-hover">
+                    <h3 class="text-xl font-semibold mb-6">区域发展数据</h3>
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="font-medium mb-3">村民人均年收入增长</h4>
+                            <div class="h-48">
+                                <canvas id="incomeChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-gray-50 p-4 rounded-lg text-center">
+                                <div class="text-3xl font-bold text-primary mb-1">+120%</div>
+                                <div class="text-sm text-gray-600">就业人数增长</div>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg text-center">
+                                <div class="text-3xl font-bold text-secondary mb-1">+350%</div>
+                                <div class="text-sm text-gray-600">游客量增长</div>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg text-center">
+                                <div class="text-3xl font-bold text-tertiary mb-1">+280%</div>
+                                <div class="text-sm text-gray-600">村集体经济增收</div>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg text-center">
+                                <div class="text-3xl font-bold text-dark mb-1">50+</div>
+                                <div class="text-sm text-gray-600">返乡创业青年</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 视频故事 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <div class="p-8 flex flex-col justify-center">
+                        <h3 class="text-2xl font-semibold mb-4">橘乡蜕变记</h3>
+                        <p class="text-gray-600 mb-6">一段5分钟的视频，记录"钓驻橘乡绿"项目如何让一个普通的乡村焕发新活力，从资源闲置到产业兴旺，从人才流失到人才回归，从单一农业到三产融合的蜕变历程。</p>
+                        <div class="flex items-center space-x-4">
+                            <a href="#" class="inline-flex items-center px-6 py-3 bg-primary hover:bg-primary/90 text-white font-medium rounded-full scale-hover">
+                                <i class="fa fa-play-circle mr-2"></i> 观看视频
+                            </a>
+                            <a href="#" class="inline-flex items-center text-gray-600 hover:text-primary">
+                                查看更多视频 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative h-80 lg:h-auto">
+                        <img src="https://picsum.photos/id/1059/800/600" alt="橘乡蜕变视频封面" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-20 h-20 rounded-full bg-primary/80 flex items-center justify-center text-white cursor-pointer hover:bg-primary transition-colors">
+                                <i class="fa fa-play text-2xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文创商城 -->
+    <section id="shop" class="section-padding bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">文创商城</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">精选橘乡特色文创产品，把橘香带回家</p>
+            </div>
+            
+            <!-- 分类导航 -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="shop-filter active px-6 py-2 bg-primary text-white rounded-full">全部产品</button>
+                <button class="shop-filter px-6 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-full transition-colors">核心基础款</button>
+                <button class="shop-filter px-6 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-full transition-colors">季节限定款</button>
+                <button class="shop-filter px-6 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-full transition-colors">联名定制款</button>
+                <button class="shop-filter px-6 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-full transition-colors">文创周边</button>
+            </div>
+            
+            <!-- 产品展示 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 产品1 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/1080/600/600" alt="橘子果酱" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute top-3 right-3 bg-primary text-white text-xs px-2 py-1 rounded">热销</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">橘子果酱</h3>
+                        <p class="text-gray-500 text-sm mb-3">纯手工制作，无添加剂</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥38.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品2 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/292/600/600" alt="橘香果酒" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">橘香果酒</h3>
+                        <p class="text-gray-500 text-sm mb-3">低度果酒，口感醇厚</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥88.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品3 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/175/600/600" alt="陈皮普洱" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute top-3 right-3 bg-secondary text-white text-xs px-2 py-1 rounded">联名款</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">陈皮普洱</h3>
+                        <p class="text-gray-500 text-sm mb-3">橘乡陈皮与云南普洱</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥128.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品4 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/118/600/600" alt="橘香护手霜" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">橘香护手霜</h3>
+                        <p class="text-gray-500 text-sm mb-3">天然成分，滋润保湿</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥45.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品5 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/106/600/600" alt="橘瓣造型收纳盒" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">橘瓣造型收纳盒</h3>
+                        <p class="text-gray-500 text-sm mb-3">创意设计，实用美观</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥59.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品6 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/163/600/600" alt="橘小钓玩偶" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute top-3 right-3 bg-tertiary text-white text-xs px-2 py-1 rounded">新品</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">"橘小钓"玩偶</h3>
+                        <p class="text-gray-500 text-sm mb-3">原创IP，儿童最爱</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥68.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品7 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/131/600/600" alt="钓橘日记手账本" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">"钓橘日记"手账本</h3>
+                        <p class="text-gray-500 text-sm mb-3">记录美好时光</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥32.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品8 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://picsum.photos/id/225/600/600" alt="橘乡礼盒" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute top-3 right-3 bg-primary text-white text-xs px-2 py-1 rounded">热销</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">橘乡礼盒（豪华版）</h3>
+                        <p class="text-gray-500 text-sm mb-3">内含多种特色产品</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-bold">¥268.00</span>
+                            <button class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block px-8 py-3 border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold rounded-full transition-colors duration-300">
+                    查看更多产品
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-dark mb-4">联系我们</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">我们期待您的光临与垂询，共同谱写橘乡发展新篇章</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- 左侧：联系信息和地图 -->
+                <div class="space-y-8">
+                    <!-- 联系信息 -->
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <h3 class="text-2xl font-semibold mb-6">联系方式</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fa fa-map-marker text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">地理位置</h4>
+                                    <p class="text-gray-600">陕西省汉中市XX县XX镇橘香村钓驻橘乡绿项目园区</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fa fa-phone text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">联系电话</h4>
+                                    <p class="text-gray-600">0916-XXXXXXX</p>
+                                    <p class="text-gray-600">138-XXXX-XXXX（王经理）</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fa fa-envelope text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">电子邮箱</h4>
+                                    <p class="text-gray-600">contact@diaozhu-juxianglu.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fa fa-clock-o text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">开放时间</h4>
+                                    <p class="text-gray-600">周一至周五：9:00-18:00</p>
+                                    <p class="text-gray-600">周六至周日：8:30-19:00</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fa fa-weixin text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">官方微信</h4>
+                                    <div class="flex items-center">
+                                        <img src="https://picsum.photos/id/1/100/100" alt="微信公众号二维码" class="w-24 h-24 mr-4">
+                                        <p class="text-gray-600">扫码关注公众号<br>获取更多资讯</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 交通指南 -->
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <h3 class="text-2xl font-semibold mb-6">交通指南</h3>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-semibold mb-3 flex items-center">
+                                    <i class="fa fa-car text-primary mr-2"></i>
+                                    自驾路线
+                                </h4>
+                                <p class="text-gray-600 pl-6">从汉中市区出发，沿XX高速行驶约40公里，从XX出口下高速，沿指示牌行驶约10公里即可到达。园区内设有免费停车场。</p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold mb-3 flex items-center">
+                                    <i class="fa fa-bus text-primary mr-2"></i>
+                                    公共交通
+                                </h4>
+                                <p class="text-gray-600 pl-6">从汉中市汽车站乘坐前往XX镇的班车，在橘香村站下车，步行约5分钟即可到达园区入口。班车每小时一班，车程约1小时。</p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold mb-3 flex items-center">
+                                    <i class="fa fa-taxi text-primary mr-2"></i>
+                                    项目接驳车
+                                </h4>
+                                <p class="text-gray-600 pl-6">每日9:00、14:00从XX高铁站有接驳车直达园区，需提前一天预约。预约电话：0916-XXXXXXX。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧：地图和留言反馈 -->
+                <div class="space-y-8">
+                    <!-- 地图 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg h-80">
+                        <img src="https://picsum.photos/id/101/800/600" alt="项目地理位置地图" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-white px-4 py-2 rounded-lg shadow-md">
+                            <a href="#" class="text-primary hover:text-primary/80 font-medium">查看大图</a>
+                        </div>
+                    </div>
+                    
+                    <!-- 留言反馈 -->
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <h3 class="text-2xl font-semibold mb-6">留言反馈</h3>
+                        
+                        <form>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label class="block text-gray-700 mb-2" for="feedback-name">您的姓名</label>
+                                    <input type="text" id="feedback-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的姓名">
+                                </div>
+                                <div>
+                                    <label class="block text-gray-700 mb-2" for="feedback-phone">联系电话</label>
+                                    <input type="tel" id="feedback-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的联系电话">
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label class="block text-gray-700 mb-2" for="feedback-type">反馈类型</label>
+                                <select id="feedback-type" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                    <option value="">请选择反馈类型</option>
+                                    <option value="suggestion">建议</option>
+                                    <option value="complaint">投诉</option>
+                                    <option value="inquiry">咨询</option>
+                                    <option value="praise">表扬</option>
+                                    <option value="other">其他</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label class="block text-gray-700 mb-2" for="feedback-content">反馈内容</label>
+                                <textarea id="feedback-content" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的反馈内容"></textarea>
+                            </div>
+                            
+                            <div class="text-right">
+                                
